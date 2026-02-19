@@ -1,0 +1,149 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(150deg, #002767, #7601a8);
+    padding: 10px;
+}
+
+.todo {
+    background-color: #fff;
+    width: 100%;
+    max-width: 540px;
+    margin: 100px auto 20px;
+    padding: 40px 30px 50px;
+    border-radius: 12px;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.3);
+    
+}
+
+.todo h2 {
+    color: #001e4d;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.todo h2 img {
+    width: 30px;
+    margin-left: 10px;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #edeef0;
+    border-radius: 30px;
+    padding-left: 20px;
+    margin-bottom: 25px;
+}
+
+input{
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 10px;
+    font-weight: 15px;
+    font-size: 17px;
+}
+
+button {
+    padding: 16px 50px;
+    border: none;
+    outline: none;
+    background: #fb654b;
+    cursor: pointer;
+    color: #fff;
+    border-radius: 40px;
+    font-size: 17px;
+}
+
+button:hover {
+    background: #fa755d;
+}
+
+button:active {
+    background: #fc8b77;
+}
+
+ul li {
+    list-style: none;
+    font-size: 18px;
+    padding: 12px 8px 12px 50px;
+    cursor: pointer;
+    user-select: none;
+    position: relative;
+}
+
+ul li::before {
+    content: '';
+    position: absolute;
+    height: 28px;
+    width: 28px;
+    border-radius: 50%;
+    background-image: url(unchecked.png);
+    background-size: cover;
+    background-position: center;
+    left: 8px;
+    top: 9px;
+}
+
+ul li.checked {
+    color: #555;
+    text-decoration: line-through;
+}
+
+ul li.checked::before {
+    background-image: url(checked.png);
+}
+
+ul li span{
+    position: absolute;
+    right: 10px;
+    top: 5px;
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+    color: #555;
+    text-align: center;
+    line-height: 40px;
+    border-radius: 50%;
+}
+
+.clcbtns {
+    display: flex;
+    gap: 50px;
+    margin-top: 50px;
+    justify-content: center;
+    align-items: center;
+}
+.clcbtns button {
+    font-size: 15px;
+    padding: 10px 15px;
+    background-color: #361fff;
+    font-weight: 10px;
+}
+
+.clcbtns button:hover {
+    background-color: #5340fe;
+}
+.clcbtns button:active {
+    background-color: #7162fb;
+}
+ul li span:hover {
+    background-color: #edeef0;
+}
+
+ul li span:active {
+    background-color: #dddddd;
+    transform: scale(0.95);
+    transition: all 1s ease;
+}
